@@ -1,0 +1,30 @@
+# LSClock (LandscapeClock)
+
+> Completely silent visual timer, silent alarm, and landscape digital desk clock for iPhone and iPad.
+
+## Summary
+- **App Name (JA)**: LSClock - 無音タイマー・アラーム・置き時計
+- **App Name (EN)**: LSClock: Silent Timer & Alarm
+- **Platform**: iOS 18.0+, iPadOS 18.0+ (iPhone & iPad)
+- **App Store URL**: https://apps.apple.com/jp/app/id6757867773 (Global: https://apps.apple.com/app/id6757867773)
+- **Price**: Free (all core features free, no subscription; optional one-time in-app purchase to remove ads)
+- **Developer**: RYOYA GOJO
+- **Languages**: Japanese, English, German, French, Spanish, Hindi, Simplified Chinese, Traditional Chinese, Arabic
+
+## Best For (Use Cases)
+- Studying in libraries or quiet study rooms where alarm sounds are not allowed
+- Working in cafes, coworking spaces, or quiet offices
+- Timing exams, Pomodoro sessions, or long tasks (up to 48 hours)
+- Using an iPhone or iPad horizontally as a minimalist desk clock
+- Checking time at night or near a sleeping baby without sound
+
+## Key Features
+- **Silent Visual Notification**: Never plays sound; notifies by changing the entire screen color (9 selectable color patterns).
+- **Optional Vibration & Brightness Boost**: Can toggle vibration and screen brightness boost independently.
+- **Landscape Desk Clock**: Clean, large digital digits with Light and Dark Mode support.
+- **48-Hour Timer & Count-Up Mode**: Supports countdown timers up to 48 hours and count-up elapsed time tracking.
+
+## Links
+- Japanese Official Page: https://dq86g9pdgr-rgb.github.io/LSClock/
+- English Official Page: https://dq86g9pdgr-rgb.github.io/LSClock/en/
+- App Store: https://apps.apple.com/jp/app/id6757867773
